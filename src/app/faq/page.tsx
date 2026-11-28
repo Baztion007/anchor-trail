@@ -3,7 +3,7 @@ import Link from "next/link";
 import { Breadcrumbs } from "@/components/site/Breadcrumbs";
 import { FaqAccordion } from "@/components/blog/FaqAccordion";
 import { articles } from "@/data/articles";
-import { absoluteUrl, breadcrumbJsonLd, faqJsonLd, jsonLdScript, SITE } from "@/lib/seo";
+import { OG_DEFAULT_IMAGE, absoluteUrl, breadcrumbJsonLd, faqJsonLd, jsonLdScript, SITE } from "@/lib/seo";
 
 const dateFormatter = new Intl.DateTimeFormat("en-US", {
   month: "short",
@@ -25,6 +25,7 @@ export function generateMetadata(): Metadata {
       siteName: SITE.name,
       type: "website",
       locale: "en_US",
+      images: [OG_DEFAULT_IMAGE],
     },
   };
 }

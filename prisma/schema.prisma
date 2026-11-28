@@ -30,3 +30,14 @@ model Post {
   createdAt DateTime @default(now())
   updatedAt DateTime @updatedAt
 }
+
+/// Newsletter email capture. One row per address — the API route upserts by
+/// the unique email so repeat signups never duplicate (re-subscribing after
+/// a cleanup just refreshes the source tag). `source` records which surface
+/// converted ("homepage", "blog:<slug>") for later list segmentation.
+model NewsletterSignup {
+  id        String   @id @default(cuid())
+  email     String   @unique
+  source    String   @default("site")
+  createdAt DateTime @default(now())
+}

@@ -5,12 +5,13 @@ import { ArrowRight, CalendarDays, Clock } from "lucide-react";
 
 import { ComparisonTable } from "@/components/affiliate/ComparisonTable";
 import { DealsGrid } from "@/components/site/DealsGrid";
+import { NewsletterSignup } from "@/components/site/NewsletterSignup";
 import { PriceDisclaimer } from "@/components/site/PriceDisclaimer";
 import { SearchTabs } from "@/components/site/SearchTabs";
 import { SectionHeading } from "@/components/site/SectionHeading";
 import { articles } from "@/data/articles";
 import { deals } from "@/data/deals";
-import { SITE, itemListJsonLd, jsonLdScript } from "@/lib/seo";
+import { OG_DEFAULT_IMAGE, SITE, itemListJsonLd, jsonLdScript } from "@/lib/seo";
 import type { TableCell } from "@/types/affiliate";
 
 export const metadata: Metadata = {
@@ -26,6 +27,7 @@ export const metadata: Metadata = {
     siteName: SITE.name,
     type: "website",
     locale: "en_US",
+    images: [OG_DEFAULT_IMAGE],
   },
   twitter: {
     card: "summary_large_image",
@@ -33,6 +35,7 @@ export const metadata: Metadata = {
     creator: SITE.twitter,
     title: "Anchor & Trail — Luxury Cruises & Budget Backpacking, Honestly Compared",
     description: SITE.description,
+    images: [OG_DEFAULT_IMAGE.url],
   },
 };
 
@@ -274,6 +277,16 @@ export default function HomePage() {
             </article>
           ))}
         </div>
+      </section>
+
+      {/* -------------------------------------------------------------- */}
+      {/* Newsletter — owned audience; conversion block before the footer */}
+      {/* -------------------------------------------------------------- */}
+      <section
+        aria-label="Newsletter"
+        className="mx-auto max-w-7xl px-4 pb-16 sm:px-6 lg:px-8"
+      >
+        <NewsletterSignup source="homepage" />
       </section>
 
       <script

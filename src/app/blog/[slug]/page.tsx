@@ -4,6 +4,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Clock } from "lucide-react";
 import { AffiliateLink } from "@/components/affiliate/AffiliateLink";
+import { NewsletterSignup } from "@/components/site/NewsletterSignup";
 import { ArticleRenderer } from "@/components/blog/ArticleRenderer";
 import { AuthorCard } from "@/components/blog/AuthorCard";
 import { FaqAccordion } from "@/components/blog/FaqAccordion";
@@ -253,6 +254,11 @@ export default async function ArticlePage({
               ))}
             </div>
           </section>
+
+          {/* Newsletter — owned audience; conversion block after the guide. */}
+          <div className="mt-10">
+            <NewsletterSignup source={`blog:${slug}`} />
+          </div>
         </div>
 
         <aside className="lg:pt-2">

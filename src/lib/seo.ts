@@ -14,6 +14,39 @@ export function absoluteUrl(path: string): string {
   return `${SITE.url}${path.startsWith("/") ? path : `/${path}`}`;
 }
 
+/* ------------------------------------------------------------------ */
+/* Social share cards                                                  */
+/* ------------------------------------------------------------------ */
+
+/**
+ * og:image / twitter:image payloads. Every image in /public/images is
+ * 1344x768, so one size block fits all. Pages that define their own
+ * `openGraph` block MUST set images here: the Metadata API shallow-merges
+ * openGraph, so an override without images silently drops the layout's
+ * default card (this bit the homepage and all three hubs — they shipped
+ * with NO og:image until this was fixed).
+ */
+export const OG_DEFAULT_IMAGE = {
+  url: "/images/og-default.png",
+  width: 1344,
+  height: 768,
+  alt: "A cruise ship at anchor offshore while a backpacker stands on a golden coastal trail at dusk",
+} as const;
+
+export const OG_CRUISE_IMAGE = {
+  url: "/images/hero-cruise.jpg",
+  width: 1344,
+  height: 768,
+  alt: "Luxury cruise ship off a Mediterranean coast at golden hour",
+} as const;
+
+export const OG_BACKPACKING_IMAGE = {
+  url: "/images/hero-backpacking.jpg",
+  width: 1344,
+  height: 768,
+  alt: "Backpacker on a mountain trail at golden hour",
+} as const;
+
 export function websiteJsonLd(): Record<string, unknown> {
   return {
     "@type": "WebSite",

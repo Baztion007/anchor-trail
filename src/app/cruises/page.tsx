@@ -10,7 +10,7 @@ import { cruiseArticles } from "@/data/articles/cruise";
 import { deals } from "@/data/deals";
 import { stays } from "@/data/hotels";
 import { tours } from "@/data/tours";
-import { SITE, breadcrumbJsonLd, itemListJsonLd, jsonLdScript } from "@/lib/seo";
+import { OG_CRUISE_IMAGE, SITE, breadcrumbJsonLd, itemListJsonLd, jsonLdScript } from "@/lib/seo";
 import { CruisesExplorer } from "./CruisesExplorer";
 
 const CRUISE_DEALS = deals.filter((deal) => deal.vertical === "cruise");
@@ -33,6 +33,7 @@ export function generateMetadata(): Metadata {
       siteName: SITE.name,
       type: "website",
       locale: "en_US",
+      images: [OG_CRUISE_IMAGE],
     },
     twitter: {
       card: "summary_large_image",
@@ -40,6 +41,7 @@ export function generateMetadata(): Metadata {
       creator: SITE.twitter,
       title: TITLE,
       description: DESCRIPTION,
+      images: [OG_CRUISE_IMAGE.url],
     },
   };
 }

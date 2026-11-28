@@ -13,7 +13,7 @@ import { insurancePlans } from "@/data/insurance";
 import { transitRoutes } from "@/data/transit";
 import { deals } from "@/data/deals";
 import { tours } from "@/data/tours";
-import { SITE, breadcrumbJsonLd, itemListJsonLd, jsonLdScript } from "@/lib/seo";
+import { OG_BACKPACKING_IMAGE, SITE, breadcrumbJsonLd, itemListJsonLd, jsonLdScript } from "@/lib/seo";
 import { BackpackingExplorer } from "./BackpackingExplorer";
 
 const BACKPACKING_DEALS = deals.filter((deal) => deal.vertical === "backpacking");
@@ -35,6 +35,7 @@ export function generateMetadata(): Metadata {
       siteName: SITE.name,
       type: "website",
       locale: "en_US",
+      images: [OG_BACKPACKING_IMAGE],
     },
     twitter: {
       card: "summary_large_image",
@@ -42,6 +43,7 @@ export function generateMetadata(): Metadata {
       creator: SITE.twitter,
       title: TITLE,
       description: DESCRIPTION,
+      images: [OG_BACKPACKING_IMAGE.url],
     },
   };
 }

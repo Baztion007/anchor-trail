@@ -15,7 +15,7 @@ import { insurancePlans } from "@/data/insurance";
 import { stays } from "@/data/hotels";
 import { tours } from "@/data/tours";
 import { transitRoutes } from "@/data/transit";
-import { SITE, breadcrumbJsonLd, itemListJsonLd, jsonLdScript } from "@/lib/seo";
+import { OG_DEFAULT_IMAGE, SITE, breadcrumbJsonLd, itemListJsonLd, jsonLdScript } from "@/lib/seo";
 
 const TITLE = "Excursions & Stays — Tours, Hotels, Hostels & Transit";
 const DESCRIPTION =
@@ -33,6 +33,7 @@ export function generateMetadata(): Metadata {
       siteName: SITE.name,
       type: "website",
       locale: "en_US",
+      images: [OG_DEFAULT_IMAGE],
     },
     twitter: {
       card: "summary_large_image",
@@ -40,6 +41,7 @@ export function generateMetadata(): Metadata {
       creator: SITE.twitter,
       title: TITLE,
       description: DESCRIPTION,
+      images: [OG_DEFAULT_IMAGE.url],
     },
   };
 }

@@ -4,7 +4,7 @@ import { Breadcrumbs } from "@/components/site/Breadcrumbs";
 import { SectionHeading } from "@/components/site/SectionHeading";
 import { siteAuthor } from "@/data/author";
 import { EDITORIAL_STANDARDS } from "@/data/editorial";
-import { absoluteUrl, breadcrumbJsonLd, jsonLdScript, SITE } from "@/lib/seo";
+import { OG_DEFAULT_IMAGE, absoluteUrl, breadcrumbJsonLd, jsonLdScript, SITE } from "@/lib/seo";
 
 const STATS: { value: string; label: string }[] = [
   { value: "14", label: "years covering cruises & overland travel" },
@@ -25,6 +25,7 @@ export function generateMetadata(): Metadata {
       description:
         "Maya Ellison's bio, review methodology, and the editorial standards behind every Anchor & Trail guide.",
       url: absoluteUrl("/about"),
+      images: [OG_DEFAULT_IMAGE],
     },
   };
 }
