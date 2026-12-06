@@ -20,7 +20,7 @@ export function GET(): Response {
 
 > ${SITE.tagline}
 
-Anchor & Trail is an independent, reader-supported travel publication covering both ends of the travel budget spectrum: luxury cruises and budget backpacking. Every review is based on first-hand sailings and hostel stays, rate tracking going back to 2019, and trips booked with our own money — no comped stays, no paid placements, and no partner edit rights. Written and edited by Maya Ellison (14 years covering cruises and overland travel, 62 countries, 23 cruise lines sailed).
+Anchor & Trail is an independent, reader-supported travel publication covering both ends of the travel budget spectrum: luxury cruises and budget backpacking. Guides are built on fare tracking, official rate pages, and transparent cost math; each guide states where it draws on first-hand experience and where it draws on research. No comped stays, no paid placements, and no partner edit rights. Written and edited by Sean.
 
 ## In-depth guides
 ${guides}
@@ -35,7 +35,7 @@ ${guides}
 - [Trip Budget Calculator](${absoluteUrl("/calculator")}): interactive per-trip cost estimates across both travel styles
 
 ## About & trust
-- [About Maya Ellison](${absoluteUrl("/about")}): author biography, review methodology, and editorial standards
+- [About Sean](${absoluteUrl("/about")}): author biography, review methodology, and editorial standards
 - [Travel FAQ](${absoluteUrl("/faq")}): every question answered across the guides, collected on one page
 - [Affiliate Disclosure & Editorial Standards](${absoluteUrl("/disclosure")}): every affiliate partnership and exactly how the site earns money
 - [Privacy Policy](${absoluteUrl("/privacy")})

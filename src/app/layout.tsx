@@ -30,7 +30,7 @@ export const metadata: Metadata = {
   },
   description: SITE.description,
   applicationName: SITE.name,
-  authors: [{ name: "Maya Ellison", url: `${SITE.url}/blog` }],
+  authors: [{ name: "Sean", url: `${SITE.url}/blog` }],
   creator: "Anchor & Trail",
   openGraph: {
     type: "website",

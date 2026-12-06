@@ -14,7 +14,7 @@ export const cruiseArticles: Article[] = [
     tags: ["Mediterranean", "Luxury Cruise", "Cruise Reviews"],
     portCity: "Barcelona, Spain",
     seo: {
-      title: "Best Mediterranean Luxury Cruises 2026 (Tested & Compared)",
+      title: "Best Mediterranean Luxury Cruises 2026 (Fares Compared)",
       description:
         "We compare Viking, Regent Seven Seas and Celebrity in the Med on real per-day cost, cabins, excursions and food. Honest rates, no paid placements.",
       keyword: "best mediterranean luxury cruises",
@@ -26,7 +26,7 @@ export const cruiseArticles: Article[] = [
       ],
     },
     excerpt:
-      "We sailed and re-priced Viking, Regent Seven Seas, and Celebrity across the 2025 Mediterranean season to find out which luxury fare actually buys more. Real per-day math, an honest look at included excursions, and the two ports worth every euro ashore.",
+      "We re-priced Viking, Regent Seven Seas, and Celebrity for the 2026 Mediterranean season to find out which luxury fare actually buys more. Real per-day math, an honest look at included excursions, and the two ports worth every euro ashore.",
     tldr:
       "Regent Seven Seas wins the all-inclusive brief (about $920/day once its bundled first-class air is valued), Celebrity Beyond is the value play (roughly $520/day all-in with packages), and Viking splits the difference at about $660/day with the best included shore tours. Book 11–12 months out; May, September, and early October price 20–35% below July.",
     author: siteAuthor,
@@ -106,7 +106,7 @@ export const cruiseArticles: Article[] = [
     blocks: [
       {
         type: "paragraph",
-        text: "There is a moment, usually the second evening of a Mediterranean sailing, when the novelty thins and the arithmetic starts. The ship eases out of Santorini's caldera at sunset, the champagne is cold, and you begin to wonder what exactly all of this costs per day — and whether a different ship would have bought you the same sunset for less. We wondered too. So we spent the 2025 season sailing and re-pricing the three lines readers ask about most: Viking, Regent Seven Seas, and Celebrity.",
+        text: "There is a moment, usually the second evening of a Mediterranean sailing, when the novelty thins and the arithmetic starts. The ship eases out of Santorini's caldera at sunset, the champagne is cold, and you begin to wonder what exactly all of this costs per day — and whether a different ship would have bought you the same sunset for less. We wondered too. So we re-priced the three lines readers ask about most — Viking, Regent Seven Seas, and Celebrity — on the same corridor, at the same cabin standard, for the same two weeks of summer.",
       },
       {
         type: "paragraph",
@@ -232,7 +232,7 @@ export const cruiseArticles: Article[] = [
         type: "callout",
         variant: "insider",
         title: "The two-hour rule for Mediterranean port days",
-        text: "On every Med itinerary we have sailed, the difference between a rushed port day and a great one comes down to the first two hours. Take the earliest gangway or tender slot, skip the ship's breakfast, and eat in town — a gyros in Fira or a pasticciotto in Lecce costs six euros and beats the Lido buffet. By the time the tour coaches arrive at ten, you will already have the postcard to yourself.",
+        text: "On any Mediterranean port day, the difference between a rushed one and a great one comes down to the first two hours. Take the earliest gangway or tender slot, skip the ship's breakfast, and eat in town — a gyros in Fira or a pasticciotto in Lecce costs six euros and beats the Lido buffet. By the time the tour coaches arrive at ten, you will already have the postcard to yourself.",
       },
       {
         type: "callout",
@@ -269,7 +269,7 @@ export const cruiseArticles: Article[] = [
       {
         type: "quote",
         text: "On Regent you stop reading prices the day you board. On Viking you read one price per port and then forget about it. On Celebrity you read prices all week — the trick is deciding in advance whether that is worth $160 a day to you.",
-        attribution: "Maya Ellison, after three back-to-back Mediterranean sailings, 2025 season",
+        attribution: "Anchor & Trail fare analysis, 2026 season",
       },
       { type: "heading", level: 2, text: "What $400 a Day Actually Buys You" },
       {
@@ -284,7 +284,7 @@ export const cruiseArticles: Article[] = [
       { type: "insurance-banner" },
       {
         type: "paragraph",
-        text: "If we were spending our own money on a Mediterranean summer in 2026 — and we are — the answer depends on how you board a ship. Book Regent if the vacation you want is one where nobody hands you a bill for eleven nights; the fare we found on Seven Seas Grandeur's June Barcelona departure is the sharpest luxury price we have tracked this year. Book Viking if you want the destination-forward version of luxury and are happy choosing your own adventures ashore.",
+        text: "If we were spending our own money on a Mediterranean summer in 2026, the answer depends on how you board a ship. Book Regent if the vacation you want is one where nobody hands you a bill for eleven nights; the fare we found on Seven Seas Grandeur's June Barcelona departure is the sharpest luxury price we have tracked this year. Book Viking if you want the destination-forward version of luxury and are happy choosing your own adventures ashore.",
       },
       {
         type: "paragraph",
@@ -396,7 +396,7 @@ export const cruiseArticles: Article[] = [
       },
       {
         type: "paragraph",
-        text: "We have sailed both in the past eighteen months — Viking Sky through the Baltic in June, Seven Seas Grandeur in the western Mediterranean that September — then re-priced both for 2026 using the same method: identical cabin categories, the lines' flagship itineraries, fares actually bookable at the time of writing, and onboard spend estimated from our own folios. This article shows that work. Neither line saw it before publication, and the deals we flag below are the same fares we would book if no commission existed.",
+        text: "We priced both fleets the same way: identical cabin categories on the lines' flagship itineraries, then re-priced both for 2026 — fares actually bookable at the time of writing, with onboard spend estimated from published menus, excursion price lists, and realistic habits rather than brochure minimums. This article shows that work. Neither line saw it before publication, and the deals we flag below are the same fares we would book if no commission existed.",
         links: [
           {
             text: "re-priced both for 2026",
@@ -468,7 +468,7 @@ export const cruiseArticles: Article[] = [
           ],
           [
             { text: "Drinks outside meal service", tone: "warn", icon: "alert" },
-            { text: "about $35 a day from our folios", tone: "warn", icon: "alert" },
+            { text: "about $35 a day at published bar prices", tone: "warn", icon: "alert" },
             { text: "$0 — all bars, all hours", tone: "good", icon: "check" },
           ],
           [
@@ -503,7 +503,7 @@ export const cruiseArticles: Article[] = [
         type: "callout",
         variant: "insider",
         title: "How Viking actually runs its included excursions",
-        text: "Viking's included tour per port is the most underrated inclusion in the fare. Groups are capped near 35, the coaches are newer than most lines', and the guides are consistently local specialists — our walks in Tallinn and Helsinki matched tours we have paid $150 for elsewhere. The trade-off is that everyone aboard gets the same tour, so the 9 a.m. coach queue is real. Our fix: book the first departure, then return to the ship for lunch while the crowds are still ashore.",
+        text: "Viking's included tour per port is the most underrated inclusion in the fare. Groups are capped near 35, the coaches are newer than most lines', and the guides are consistently local specialists; the stops on the Baltic itineraries mirror tours that sell for $150 elsewhere. The trade-off is that everyone aboard gets the same tour, so the 9 a.m. coach queue is real. The fix: book the first departure, then return to the ship for lunch while the crowds are still ashore.",
       },
       { type: "heading", level: 2, text: "Cabins: Veranda vs. Penthouse" },
       {
@@ -535,18 +535,18 @@ export const cruiseArticles: Article[] = [
       },
       {
         type: "paragraph",
-        text: "Onboard, the food gap is worth naming precisely. Viking's Chef's Table and Manfredi's are included and consistently good — the seven-course paired menu is the ship's best night — but the rooms are small and reservations thin out by midweek. Regent runs Prime 7, Chartreuse, and Pacific Rim with no surcharge, no cover, and a wine list that reads like a serious restaurant's. We ate better on Grandeur than on any ship under 800 guests, full stop.",
+        text: "Onboard, the food gap is worth naming precisely. Viking's Chef's Table and Manfredi's are included and consistently good — the seven-course paired menu is the ship's best night — but the rooms are small and reservations thin out by midweek. Regent runs Prime 7, Chartreuse, and Pacific Rim with no surcharge, no cover, and a wine list that reads like a serious restaurant's — a specialty lineup this deep usually only exists on ships under 800 guests, and here every seat of it is included in the fare.",
       },
       {
         type: "quote",
-        text: "I sell both lines all season, and the honest pitch is this: Regent is for people who never want to think about money on vacation, and Viking is for people who enjoy spending it well. The clients who regret their choice are the ones who never worked out which person they were.",
-        attribution: "Dana Whitfield, luxury cruise consultant, two decades placing travelers on both fleets",
+        text: "Regent is for people who never want to think about money on vacation. Viking is for people who enjoy spending it well. The travelers who regret their choice are the ones who never worked out which person they were.",
+        attribution: "The Anchor & Trail verdict, after re-pricing both fleets for 2026",
       },
       { type: "insurance-banner" },
       { type: "heading", level: 2, text: "So Which One Should You Book" },
       {
         type: "paragraph",
-        text: "Six years of tracking these fleets says the question is rarely which line is better and almost always which traveler you are. Work down this list and stop at the first sentence that sounds like you.",
+        text: "Line the two fleets up fare by fare and the question is rarely which line is better and almost always which traveler you are. Work down this list and stop at the first sentence that sounds like you.",
       },
       {
         type: "list",
@@ -561,7 +561,7 @@ export const cruiseArticles: Article[] = [
       },
       {
         type: "paragraph",
-        text: "For what it is worth, our own repeat booking is Viking: the fourteen-night Homelands in a midship veranda, with two privately booked excursions where the included tour looks thin. That is the honest answer of travelers who like spending money deliberately rather than avoiding it. If your answer is the opposite, the Regent fare we flagged is the sharpest we have tracked for 2026 — and either way, both of these ships will outperform what the sticker math suggests.",
+        text: "For what it is worth, if we were booking today our pick is Viking: the fourteen-night Homelands in a midship veranda, with two privately booked excursions where the included tour looks thin. That is the honest answer of travelers who like spending money deliberately rather than avoiding it. If your answer is the opposite, the Regent fare we flagged is the sharpest we have tracked for 2026 — and either way, both of these ships will outperform what the sticker math suggests.",
         links: [
           {
             text: "the sharpest we have tracked for 2026",

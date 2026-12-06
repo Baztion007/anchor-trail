@@ -42,7 +42,7 @@ export const backpackingArticles: Article[] = [
           label: "Thailand Overland Loop",
           why: "Locks the big intercity legs at near off-the-street rates so improvisation cannot eat the transport budget.",
         },
-        note: "Pairs with Klook for the legs it does not cover; together they replaced a $600 group tour on my last run.",
+        note: "Pairs with Klook for the legs it does not cover; together they replace the $600 group-tour version of this route.",
       },
       {
         label: "Best Social Hostel",
@@ -103,11 +103,11 @@ export const backpackingArticles: Article[] = [
     blocks: [
       {
         type: "paragraph",
-        text: "Twenty-one days, three countries, and a number I have argued about in hostel bars on three continents: $1,400. It is enough. It is not comfortable, and it will not survive contact with a traveler who treats every evening as a cocktail occasion. But if you sleep in dorms, eat where the plastic stools outnumber the chairs and let buses do the long miles, the math in this article is real. I ran it on my last November loop through Thailand, Cambodia and Vietnam, down to the 220-baht ATM fees.",
+        text: "Twenty-one days, three countries, and one number that every argument in this guide hangs on: $1,400. It is enough. It is not comfortable, and it will not survive contact with a traveler who treats every evening as a cocktail occasion. But if you sleep in dorms, eat where the plastic stools outnumber the chairs and let buses do the long miles, the math in this article is real — priced line by line from real bus fares, guesthouse rates, and entry fees, down to the 220-baht ATM fees.",
       },
       {
         type: "paragraph",
-        text: "A quick honesty note before the spreadsheets: $1,400 here means everything after you land — twenty-one days across Bangkok, Siem Reap and central Vietnam, every bus and ferry, all visas, insurance, and a buffer for the days you get wrong. It does not include your long-haul flight from home — different article, different sale alerts. Land costs only — that is the deal, and every figure below is one I actually paid or watched hostel friends pay in late 2025.",
+        text: "A quick honesty note before the spreadsheets: $1,400 here means everything after you land — twenty-one days across Bangkok, Siem Reap and central Vietnam, every bus and ferry, all visas, insurance, and a buffer for the days you get wrong. It does not include your long-haul flight from home — different article, different sale alerts. Land costs only — that is the deal, and every figure below comes from operator price lists, booking engines, and route research tracked in late 2025.",
         // Inline monetization: the two booking-shaped phrases in the land-cost
         // definition link out to the partners that carry that inventory
         // (Klook transit, SafetyWing insurance) with article-level subIds.
@@ -247,7 +247,7 @@ export const backpackingArticles: Article[] = [
       { type: "heading", level: 2, text: "Where the Budget Breaks (and How to Fix It)" },
       {
         type: "paragraph",
-        text: "Every failed $1,400 trip I have watched, usually from the adjacent hammock, failed in the same handful of places. Not flights, not visas, not some surprise fee at a train station. Decisions made after sunset, a taxi taken instead of a ten-minute walk, one we-are-on-holiday dinner that cost a day's budget. Here is the honest list, fix attached, so you recognize the moment when it arrives.",
+        text: "Most failed $1,400 trips fail in the same handful of places. Not flights, not visas, not some surprise fee at a train station. Decisions made after sunset, a taxi taken instead of a ten-minute walk, one we-are-on-holiday dinner that cost a day's budget. Here is the honest list, fix attached, so you recognize the moment when it arrives.",
       },
       {
         type: "list",
@@ -266,7 +266,7 @@ export const backpackingArticles: Article[] = [
       },
       {
         type: "paragraph",
-        text: "My last run came in at $1,387: three weeks, Bangkok to Hanoi, one cooking class, one kayak, one regrettable pair of authentic elephant pants. If your long-haul flight is booked separately and your discipline holds before ten p.m., you can match that number. If neither is true, budget $1,700 and have a better trip for it. That is the most honest sentence in this budget, and the one travelers skip.",
+        text: "Run the budget as written and it lands at $1,387: three weeks, Bangkok to Hanoi, one cooking class, one kayak, and room for the inevitable regrettable pair of authentic elephant pants. If your long-haul flight is booked separately and your discipline holds before ten p.m., you can match that number. If neither is true, budget $1,700 and have a better trip for it. That is the most honest sentence in this budget, and the one travelers skip.",
       },
     ],
   },
@@ -367,7 +367,7 @@ export const backpackingArticles: Article[] = [
     blocks: [
       {
         type: "paragraph",
-        text: "The Balkans still run on a rumor: that Europe's prettiest coastline must cost the same as its prettiest cities. It does not. Fourteen days through Croatia, Bosnia and Montenegro at $30 a day is not backpacking folklore — it is a specific route with specific bus timetables, and I have now run it twice, once in shoulder season and once, foolishly, in August. This is the version that works: Split to Kotor, two currencies, and one border queue you should never arrive at hungry.",
+        text: "The Balkans still run on a rumor: that Europe's prettiest coastline must cost the same as its prettiest cities. It does not. Fourteen days through Croatia, Bosnia and Montenegro at $30 a day is not backpacking folklore — it is a specific route with specific bus timetables, priced two ways: once for shoulder season, and once for the version you book, foolishly, in August. This is the version that works: Split to Kotor, two currencies, and one border queue you should never arrive at hungry.",
       },
       {
         type: "paragraph",
@@ -506,7 +506,7 @@ export const backpackingArticles: Article[] = [
       { type: "tour-card", tourId: "tour-kotor-kayak" },
       {
         type: "paragraph",
-        text: "The kayak session is that paid thing: two hours paddling the bay as the cruise-day crowds drain out, with a swim stop off a pebble beach most day-trippers never find. It costs less than a Dubrovnik museum hop and beats it on every metric I track. Add the €10 round-trip boat to Perast and Our Lady of the Rocks on another morning, and you have seen the bay properly for under $40 total.",
+        text: "The kayak session is that paid thing: two hours paddling the bay as the cruise-day crowds drain out, with a swim stop off a pebble beach most day-trippers never find. It costs less than a Dubrovnik museum hop and beats it on every metric that matters. Add the €10 round-trip boat to Perast and Our Lady of the Rocks on another morning, and you have seen the bay properly for under $40 total.",
       },
       {
         type: "paragraph",
@@ -515,17 +515,17 @@ export const backpackingArticles: Article[] = [
       {
         type: "quote",
         text: "Somewhere between the third burek and the fourth border check, you stop converting prices. That is when the Balkans get cheap for real.",
-        attribution: "My own notebook, night five, Sarajevo",
+        attribution: "The cost notes behind this route",
       },
       { type: "insurance-banner" },
       { type: "heading", level: 2, text: "The Verdict: Two Weeks, Two Currencies, One Good Month" },
       {
         type: "paragraph",
-        text: "Run the table again and the route averages about $28 a day across fifteen nights, with Croatia's warn cells offset by Bosnia's green ones — which is the entire design. The Balkans are not expensive; they are uneven, and a good route simply makes the uneven parts cancel. This one does. My September run came to $431 for the whole loop, buses included; the August attempt cost $590 and considerably more patience.",
+        text: "Run the table again and the route averages about $28 a day across fifteen nights, with Croatia's warn cells offset by Bosnia's green ones — which is the entire design. The Balkans are not expensive; they are uneven, and a good route simply makes the uneven parts cancel. This one does. Run the loop in September and it comes to about $431 all-in, buses included; run the same loop in August and it costs closer to $590 and considerably more patience.",
       },
       {
         type: "paragraph",
-        text: "Who this route suits: anyone who wants Europe's postcard coastline at Southeast Asian discipline, history that outranks the beaches, and borders you can feel rather than fly over. Who it does not: travelers who need reliable July party infrastructure on a $30 budget — that number and that month cannot both be true. Pick the shoulder season, keep the order as written, and the $30 holds. It did for me, twice.",
+        text: "Who this route suits: anyone who wants Europe's postcard coastline at Southeast Asian discipline, history that outranks the beaches, and borders you can feel rather than fly over. Who it does not: travelers who need reliable July party infrastructure on a $30 budget — that number and that month cannot both be true. Pick the shoulder season, keep the order as written, and the $30 holds.",
       },
       { type: "divider" },
     ],

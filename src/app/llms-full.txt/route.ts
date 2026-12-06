@@ -84,7 +84,7 @@ export function GET(): Response {
 
 > ${SITE.tagline}
 
-Independent, reader-supported travel publication. Luxury cruises and budget backpacking, honestly compared. First-hand sailings and hostel stays only; trips booked with our own money; no comped stays, paid placements, or partner edits. Author: Maya Ellison.
+Independent, reader-supported travel publication. Luxury cruises and budget backpacking, honestly compared. Guides built on fare tracking and official rate pages; each one notes where first-hand experience ends and research begins. No comped stays, paid placements, or partner edits. Author: Sean.
 
 ---
 

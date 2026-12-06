@@ -7,23 +7,23 @@ import { EDITORIAL_STANDARDS } from "@/data/editorial";
 import { OG_DEFAULT_IMAGE, absoluteUrl, breadcrumbJsonLd, jsonLdScript, SITE } from "@/lib/seo";
 
 const STATS: { value: string; label: string }[] = [
-  { value: "14", label: "years covering cruises & overland travel" },
-  { value: "62", label: "countries on the ground" },
-  { value: "23", label: "cruise lines sailed first-hand" },
-  { value: "2019", label: "fare & rate tracking, still ongoing" },
+  { value: "4", label: "in-depth guides, re-priced as fares shift" },
+  { value: "3", label: "cruise lines compared fare-by-fare" },
+  { value: "2", label: "overland routes mapped day by day" },
+  { value: "0", label: "comped trips, press rates, or paid placements" },
 ];
 
 export function generateMetadata(): Metadata {
   return {
-    title: "About Maya Ellison — the Writer Behind Anchor & Trail",
+    title: "About Sean — the Writer Behind Anchor & Trail",
     description:
-      "Who reviews the cruises and walks the backpacking routes: Maya Ellison's bio, how Anchor & Trail tests what it recommends, and the editorial standards behind every guide.",
+      "Who runs Anchor & Trail: Sean's bio, how the guides are researched, and the editorial standards behind every recommendation.",
     alternates: { canonical: "/about" },
     openGraph: {
       type: "profile",
-      title: "About Maya Ellison — the Writer Behind Anchor & Trail",
+      title: "About Sean — the Writer Behind Anchor & Trail",
       description:
-        "Maya Ellison's bio, review methodology, and the editorial standards behind every Anchor & Trail guide.",
+        "Sean's bio, the review methodology, and the editorial standards behind every Anchor & Trail guide.",
       url: absoluteUrl("/about"),
       images: [OG_DEFAULT_IMAGE],
     },
@@ -52,7 +52,7 @@ export default function AboutPage() {
     "@type": "AboutPage",
     "@id": absoluteUrl("/about#webpage"),
     url: absoluteUrl("/about"),
-    name: "About Anchor & Trail and Maya Ellison",
+    name: "About Anchor & Trail and Sean",
     description: SITE.description,
     inLanguage: "en",
     isPartOf: { "@id": absoluteUrl("/#website") },
@@ -92,9 +92,9 @@ export default function AboutPage() {
       <p className="mt-4 max-w-2xl text-[15.5px] leading-relaxed text-ink/85">
         Anchor &amp; Trail is written, researched, and edited by one person:{" "}
         <strong className="font-semibold text-navy">{siteAuthor.name}</strong>. No
-        content farm, no AI filler, no partner talking points — one writer who has
-        spent {STATS[0].value} years covering both ends of the travel budget
-        spectrum, usually within the same year.
+        content farm, no AI filler, no partner talking points — one writer who
+        tracks the fares, reads the official rate pages, and publishes the math
+        as it actually adds up.
       </p>
 
       <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
@@ -110,25 +110,25 @@ export default function AboutPage() {
       </div>
 
       <section aria-label="About the author" className="mt-14">
-        <SectionHeading eyebrow="The Author" title="Meet Maya Ellison" />
+        <SectionHeading eyebrow="The Author" title="Meet Sean" />
         <div className="mt-6 grid gap-8 lg:grid-cols-[minmax(0,68fr)_minmax(0,32fr)]">
           <div className="min-w-0 max-w-[68ch] space-y-4 text-[15.5px] leading-relaxed text-ink/85">
             <p>{siteAuthor.bio}</p>
             <p>
-              The method is simple and a little stubborn: sail the ships, walk the
-              routes, sleep in the hostels, and track the fares — then publish the
-              math. Reviews on this site are built from first-hand sailings and
-              stays, fare data going back to 2019, and a rule that never bends:{" "}
+              The method is unglamorous and deliberate: track the fares, read the
+              official rate pages and deck plans, price the routes, and publish
+              what it actually adds up to. Where a guide draws on first-hand
+              trips, it says so; where it is built on research rather than a
+              personal sailing or stay, it says that too —{" "}
               <strong className="font-semibold text-navy">
-                if it wouldn&apos;t survive a booking with our own money, it doesn&apos;t
-                get recommended.
+                no claim here is dressed up as a trip we didn&apos;t take.
               </strong>
             </p>
             <p>
-              That&apos;s also why the site spans such different price brackets. The
-              same person booking a Regent suite and a $12 dorm bunk knows exactly
-              where the trade-offs actually are — and where marketing claims on
-              both ends fall apart.
+              That&apos;s also why the site spans such different price brackets. A
+              $12 dorm bunk and a Regent suite answer the same question — what am
+              I actually paying for? — and the honest answer is usually somewhere
+              the marketing on both ends never mentions.
             </p>
             <p className="text-[14px] text-mist">
               Want the receipts? Every guide links its data sources, and the{" "}
@@ -165,7 +165,7 @@ export default function AboutPage() {
                 href="/blog"
                 className="mt-4 inline-flex min-h-[44px] items-center text-[13.5px] font-semibold text-navy underline decoration-gold decoration-2 underline-offset-4 hover:text-gold-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-navy motion-safe:transition-colors motion-safe:duration-200 ease-out"
               >
-                All guides by Maya →
+                All guides by Sean →
               </Link>
             </div>
           </aside>
