@@ -63,6 +63,20 @@ export async function POST(request: Request) {
       ? source.trim().slice(0, MAX_SOURCE_LENGTH)
       : "site";
 
+  // Storage guard: this deployment may run without a database (Netlify
+  // serverless has no writable filesystem, and .env is not committed).
+  // Failing honestly beats a "please try again" that can never succeed.
+  if (!process.env.DATABASE_URL) {
+    return NextResponse.json(
+      {
+        ok: false,
+        error:
+          "Newsletter storage is not wired up on this deployment yet — your email was not saved.",
+      },
+      { status: 503 }
+    );
+  }
+
   try {
     const existing = await db.newsletterSignup.findUnique({
       where: { email: normalized },
@@ -84,9 +98,16 @@ export async function POST(request: Request) {
     return NextResponse.json({ ok: true, alreadySubscribed: false });
   } catch (error) {
     console.error("[api/newsletter] signup failed", error);
+    // 503, not 500: storage is unavailable (read-only filesystem, missing
+    // engine, unreachable file) — retrying now cannot succeed, so the copy
+    // should not pretend it will.
     return NextResponse.json(
-      { ok: false, error: "Something went wrong on our side — please try again in a moment." },
-      { status: 500 }
+      {
+        ok: false,
+        error:
+          "We could not save your email just now — the signup store is temporarily unavailable on our side. Your address was not lost on your end; please try again later.",
+      },
+      { status: 503 }
     );
   }
 }
