@@ -189,7 +189,7 @@ export default function PrivacyPage() {
           Questions
         </h2>
         <p className="mt-3 max-w-[68ch] text-[15px] leading-relaxed text-ink/85">
-          For privacy questions, correction requests, or other enquiries, use the contact form at /contact. We use submitted details only to respond.
+          For privacy questions, correction requests, or other enquiries, use the <a href="/contact" className="font-semibold text-navy underline decoration-gold decoration-2 underline-offset-4">contact form</a>. We use submitted details only to respond.
         </p>
       </section>
     </div>
