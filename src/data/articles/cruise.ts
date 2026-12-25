@@ -99,7 +99,7 @@ export const cruiseArticles: Article[] = [
       },
       {
         type: "paragraph",
-        text: "Nothing here is sponsored, and no line reviewed a word before publication. The per-day figures are ours: fares we could actually book in January 2026, divided across the advertised nights, adjusted for what each fare includes. When Regent bundles air, gratuities, every excursion, and every pour into one price while Viking includes none of the afternoon cocktails, pretending those fares are equivalent is how cruise journalism misleads people. We would rather show you the spreadsheet.",
+        text: "Nothing here is sponsored, and no line reviewed a word before publication. The per-day figures are a historical research snapshot: fares we could book in January 2026, divided across the advertised nights and adjusted for what each fare included at that time. They are not current December 2026 quotes and should not be used as today's booking prices. When Regent bundles air, gratuities, every excursion, and every pour into one price while Viking includes none of the afternoon cocktails, pretending those fares are equivalent is how cruise journalism misleads people. We would rather show you the spreadsheet.",
       },
       {
         type: "paragraph",
