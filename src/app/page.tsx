@@ -16,12 +16,12 @@ import type { TableCell } from "@/types/affiliate";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "Anchor & Trail — Luxury Cruises & Budget Backpacking, Honestly Compared",
+    absolute: "Anchor & Trail | Cruise & Backpacking Guides",
   },
   description: SITE.description,
   alternates: { canonical: "/" },
   openGraph: {
-    title: "Anchor & Trail — Luxury Cruises & Budget Backpacking, Honestly Compared",
+    title: "Anchor & Trail | Cruise & Backpacking Guides",
     description: SITE.description,
     url: "/",
     siteName: SITE.name,
@@ -33,7 +33,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     site: SITE.twitter,
     creator: SITE.twitter,
-    title: "Anchor & Trail — Luxury Cruises & Budget Backpacking, Honestly Compared",
+    title: "Anchor & Trail | Cruise & Backpacking Guides",
     description: SITE.description,
     images: [OG_DEFAULT_IMAGE.url],
   },
