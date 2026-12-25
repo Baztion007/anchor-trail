@@ -14,7 +14,7 @@ export const cruiseArticles: Article[] = [
     tags: ["Mediterranean", "Luxury Cruise", "Cruise Reviews"],
     portCity: "Barcelona, Spain",
     seo: {
-      title: "Best Mediterranean Luxury Cruises 2026 (Fares Compared)",
+      title: "Best Mediterranean Cruises 2026",
       description:
         "We compare Viking, Regent Seven Seas and Celebrity in the Med on real per-day cost, cabins, excursions and food. Honest rates, no paid placements.",
       keyword: "best mediterranean luxury cruises",
@@ -97,7 +97,6 @@ export const cruiseArticles: Article[] = [
     ],
     relatedSlugs: [
       "viking-vs-regent-luxury-cruise-value",
-      "southeast-asia-backpacking-budget-itinerary",
     ],
     hubLinks: [
       { label: "Luxury Cruises hub", href: "/cruises" },
@@ -300,7 +299,7 @@ export const cruiseArticles: Article[] = [
     tags: ["Viking Cruises", "Regent Seven Seas", "Cruise Comparison"],
     portCity: "Copenhagen, Denmark",
     seo: {
-      title: "Viking vs. Regent Seven Seas: Real Cost-per-Day Comparison",
+      title: "Viking vs Regent: Cruise Cost Compared",
       description:
         "Viking or Regent? We break down fare math, cabins, excursions and onboard spend so your luxury cruise dollars go further. Updated for 2026 sailings.",
       keyword: "viking vs regent seven seas",
@@ -383,7 +382,6 @@ export const cruiseArticles: Article[] = [
     ],
     relatedSlugs: [
       "best-mediterranean-luxury-cruises-2026",
-      "balkans-backpacking-route-30-dollars-day",
     ],
     hubLinks: [
       { label: "Luxury Cruises hub", href: "/cruises" },
