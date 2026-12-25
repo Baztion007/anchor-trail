@@ -9,7 +9,7 @@ export async function generateMetadata(): Promise<Metadata> {
   return {
     title: "Travel Guides — Cruise & Backpacking Editorial",
     description:
-      "Honest cruise reviews, backpacking itineraries, and gear-and-insurance guides from Anchor & Trail — every pick anchored to live partner rates, never stale sticker prices.",
+      "Independent cruise reviews, backpacking itineraries, and gear guides with transparent cost breakdowns and current partner rates.",
     alternates: { canonical: "/blog" },
   };
 }

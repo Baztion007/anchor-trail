@@ -276,7 +276,7 @@ export const backpackingArticles: Article[] = [
     category: "backpacking",
     tags: ["Balkans", "Budget Itinerary", "Montenegro"],
     seo: {
-      title: "Balkans Backpacking Route: Croatia, Bosnia & Montenegro on $30/Day",
+      title: "Balkans Backpacking: Croatia, Bosnia & Montenegro on $30/Day",
       description:
         "A tested two-week Split to Kotor route with real hostel prices, bus fares and the daily math that keeps the Balkans under $30 a day.",
       keyword: "balkans backpacking route",

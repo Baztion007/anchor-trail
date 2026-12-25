@@ -7,7 +7,7 @@ export async function generateMetadata(): Promise<Metadata> {
   return {
     title: "Trip Budget Calculator — Real Daily Costs, Honest Math",
     description:
-      "Pick a travel style, destination, and trip length to estimate real all-in costs from our snapshot 2026 rate table — then walk away with the exact booking checklist we use ourselves.",
+      "Estimate all-in trip costs by travel style, destination, and length using our 2026 rate snapshot, then get a practical booking checklist.",
     alternates: { canonical: "/calculator" },
   };
 }

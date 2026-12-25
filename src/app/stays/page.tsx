@@ -19,7 +19,7 @@ import { OG_DEFAULT_IMAGE, SITE, breadcrumbJsonLd, itemListJsonLd, jsonLdScript 
 
 const TITLE = "Excursions & Stays — Tours, Hotels, Hostels & Transit";
 const DESCRIPTION =
-  "Every tour, hotel, hostel and transit leg we recommend in one place — Go City passes, Expedia stays, and Klook & Omio transit corridors.";
+  "Compare recommended tours, hotels, hostels, and transit options, with partner links to check current rates and availability.";
 
 export function generateMetadata(): Metadata {
   return {

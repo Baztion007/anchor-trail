@@ -8,7 +8,7 @@ export async function generateMetadata(): Promise<Metadata> {
   return {
     title: "Affiliate Disclosure — How Anchor & Trail Is Funded",
     description:
-      "The short version: when you book through our links, the partner pays us a commission and you pay the same price. Here is the full list of partners and our standards.",
+      "When you book through our links, partners may pay us a commission at no extra cost. See our partners and editorial standards.",
     alternates: { canonical: "/disclosure" },
   };
 }

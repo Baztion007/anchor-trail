@@ -38,7 +38,7 @@ export const metadata: Metadata = {
     siteName: SITE.name,
     url: SITE.url,
     locale: "en_US",
-    title: "Anchor & Trail — Luxury Cruises & Budget Backpacking, Honestly Compared",
+    title: "Anchor & Trail | Cruise & Backpacking Guides",
     description: SITE.description,
     images: [
       {
@@ -53,6 +53,8 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     site: SITE.twitter,
     creator: SITE.twitter,
+    title: "Anchor & Trail | Cruise & Backpacking Guides",
+    description: SITE.description,
     images: ["/images/og-default.png"],
   },
   robots: {
