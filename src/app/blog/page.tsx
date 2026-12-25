@@ -7,7 +7,7 @@ import { BlogIndex } from "./BlogIndex";
 
 export async function generateMetadata(): Promise<Metadata> {
   return {
-    title: "Travel Guides — Cruise & Backpacking Editorial",
+    title: "Travel Guides",
     description:
       "Independent cruise reviews, backpacking itineraries, and gear guides with transparent cost breakdowns and current partner rates.",
     alternates: { canonical: "/blog" },
