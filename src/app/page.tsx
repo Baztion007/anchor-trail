@@ -156,7 +156,7 @@ export default function HomePage() {
             </h1>
             <p className="mt-4 max-w-xl text-[15px] text-canvas/85">
               Anchor &amp; Trail reviews both ends of travel: champagne-gold cruise fares and
-              shoestring backpacking routes. Real math, independent picks, zero paid placements.
+              shoestring backpacking routes. Research-led comparisons, independent picks, and transparent affiliate disclosures.
             </p>
           </div>
         </div>
@@ -176,8 +176,8 @@ export default function HomePage() {
       >
         <SectionHeading
           eyebrow="Curated Voyages & Routes"
-          title="This Month's Honest Deals"
-          description="Six picks across both verticals — three sails, three routes — re-checked monthly against live operator pricing. No paid placements, ever."
+          title="Featured Travel Picks"
+          description="Six curated picks across both verticals — three cruises and three backpacking routes. Cost figures are indicative research estimates; use each partner link to check current availability and pricing."
           align="center"
         />
         <div className="mt-10">
