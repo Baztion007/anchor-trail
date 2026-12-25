@@ -26,7 +26,7 @@ const jakarta = Plus_Jakarta_Sans({
 export const metadata: Metadata = {
   metadataBase: new URL(SITE.url),
   title: {
-    default: "Anchor & Trail — Luxury Cruises & Budget Backpacking, Honestly Compared",
+    default: "Anchor & Trail | Cruise & Backpacking Guides",
     template: "%s | Anchor & Trail",
   },
   description: SITE.description,
