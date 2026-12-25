@@ -6,7 +6,7 @@ import { breadcrumbJsonLd, jsonLdScript } from "@/lib/seo";
 export const metadata: Metadata = {
   title: "Privacy Policy — What We Collect (Almost Nothing)",
   description:
-    "Anchor & Trail collects no accounts, no analytics, and no ad profiles. What we store on your device, what partners see after a click, and how to clear it.",
+    "What Anchor & Trail stores on your device, what partner sites see after a click, and how to manage your privacy.",
   alternates: { canonical: "/privacy" },
 };
 
