@@ -3,7 +3,7 @@ import type { Article, BreadcrumbItem, Faq } from "@/types/affiliate";
 
 export const SITE = {
   name: "Anchor & Trail",
-  url: "https://anchorandtrail.com",
+  url: "https://anchorandtrail.netlify.app",
   tagline: "Luxury Cruises & Budget Backpacking, Honestly Compared",
   description:
     "Anchor & Trail is the editorial bridge between luxury cruises and budget backpacking: honest deal breakdowns, real cost math, and independent reviews across both ends of travel.",
