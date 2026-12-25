@@ -25,8 +25,9 @@ export function PriceDisclaimer({ tone = "light", className }: PriceDisclaimerPr
         className={cn("mt-0.5 size-3.5 shrink-0", tone === "light" ? "text-gold-ink" : "text-gold")}
       />
       <span>
-        Prices are approximate and fluctuate based on season and availability. Booking through
-        our links comes at no extra cost to you.
+        Prices shown in our guides and tools are dated research estimates, not live quotes. They
+        can change with season, availability, exchange rates and departure point; confirm the
+        current total with the provider before booking. Booking through our links costs no extra.
       </span>
     </p>
   );
