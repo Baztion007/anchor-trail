@@ -106,7 +106,7 @@ export const backpackingArticles: Article[] = [
       },
       {
         type: "paragraph",
-        text: "A quick honesty note before the spreadsheets: $1,400 here means everything after you land — twenty-one days across Bangkok, Siem Reap and central Vietnam, every bus and ferry, all visas, insurance, and a buffer for the days you get wrong. It does not include your long-haul flight from home — different article, different sale alerts. Land costs only — that is the deal, and every figure below comes from operator price lists, booking engines, and route research tracked in late 2025.",
+        text: "A quick honesty note before the spreadsheets: $1,400 here means an illustrative land-cost budget after you land — twenty-one days across Bangkok, Siem Reap and central Vietnam, every bus and ferry, visas, insurance, and a buffer. It does not include your long-haul flight from home. The underlying operator prices and route research were tracked in late 2025, so treat the figures below as a dated planning baseline, not current December 2026 quotes; recheck transport, accommodation, entry fees and exchange rates before travelling.",
         // Inline monetization: the two booking-shaped phrases in the land-cost
         // definition link out to the partners that carry that inventory
         // (Klook transit, SafetyWing insurance) with article-level subIds.
