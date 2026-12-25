@@ -13,14 +13,14 @@ const dateFormatter = new Intl.DateTimeFormat("en-US", {
 
 export function generateMetadata(): Metadata {
   return {
-    title: "Travel FAQ — Cruise & Backpacking Questions, Answered Honestly",
+    title: "Travel FAQ: Cruise & Backpacking Answers",
     description:
-      "Every question we answer across our cruise and backpacking guides, collected in one place: real costs, booking windows, insurance, safety, and the math behind the verdicts.",
+      "Answers to common cruise and backpacking questions about trip costs, booking windows, travel insurance, safety, and planning.",
     alternates: { canonical: "/faq" },
     openGraph: {
-      title: "Travel FAQ — Cruise & Backpacking Questions, Answered Honestly",
+      title: "Travel FAQ: Cruise & Backpacking Answers",
       description:
-        "Every question we answer across our cruise and backpacking guides, collected in one place: real costs, booking windows, insurance, safety, and the math behind the verdicts.",
+        "Answers to common cruise and backpacking questions about trip costs, booking windows, travel insurance, safety, and planning.",
       url: absoluteUrl("/faq"),
       siteName: SITE.name,
       type: "website",
