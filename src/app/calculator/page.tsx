@@ -5,7 +5,7 @@ import { TripCalculator } from "./TripCalculator";
 
 export async function generateMetadata(): Promise<Metadata> {
   return {
-    title: "Trip Budget Calculator — Real Daily Costs, Honest Math",
+    title: "Trip Budget Calculator",
     description:
       "Estimate all-in trip costs by travel style, destination, and length using our 2026 rate snapshot, then get a practical booking checklist.",
     alternates: { canonical: "/calculator" },
