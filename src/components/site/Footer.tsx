@@ -90,6 +90,11 @@ export function Footer() {
                 </Link>
               </li>
               <li>
+                <Link href="/contact" className="block py-1.5">
+                  Contact
+                </Link>
+              </li>
+              <li>
                 <Link href="/disclosure#standards" className={`block py-1.5 ${footerLink}`}>
                   Editorial Standards
                 </Link>

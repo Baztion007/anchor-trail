@@ -10,8 +10,8 @@ export const metadata: Metadata = {
   alternates: { canonical: "/privacy" },
 };
 
-const LAST_UPDATED = "2026-01-15";
-const LAST_UPDATED_LABEL = "Jan 15, 2026";
+const LAST_UPDATED = "2026-12-25";
+const LAST_UPDATED_LABEL = "Dec 25, 2026";
 
 const SECTIONS: { id: string; heading: string; paragraphs: string[] }[] = [
   {
@@ -49,6 +49,14 @@ const SECTIONS: { id: string; heading: string; paragraphs: string[] }[] = [
     heading: "Your choices",
     paragraphs: [
       "You can browse the entire site without touching a single partner link, and nothing on our side tracks you either way. Clearing your browser data removes the two localStorage preferences described above. Do Not Track signals are moot here: we run no tracking scripts to honor them with.",
+    ],
+  },
+  {
+    id: "contact-form",
+    heading: "Contact form",
+    paragraphs: [
+      "If you choose to contact us, the form asks for your name, reply address, subject, and message. We use those details only to read and respond to your enquiry. Do not include payment details, passwords, health information, or other sensitive personal information.",
+      "The form is hosted through Netlify Forms. Netlify processes the submission on our behalf, so the information is also subject to Netlify privacy and security practices. We do not use contact submissions for newsletters or marketing.",
     ],
   },
   {
@@ -181,15 +189,7 @@ export default function PrivacyPage() {
           Questions
         </h2>
         <p className="mt-3 max-w-[68ch] text-[15px] leading-relaxed text-ink/85">
-          Privacy questions, correction requests, or a copy of anything we
-          hold (which, as above, is essentially nothing): write to{" "}
-          <a
-            href="mailto:privacy@anchorandtrail.com"
-            className="font-semibold text-navy underline decoration-gold decoration-2 underline-offset-4 hover:text-gold-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-navy"
-          >
-            privacy@anchorandtrail.com
-          </a>{" "}
-          and a human will answer.
+          For privacy questions, correction requests, or other enquiries, use the <a href="/contact" className="font-semibold text-navy underline decoration-gold decoration-2 underline-offset-4">contact form</a>. We use submitted details only to respond.
         </p>
       </section>
     </div>
