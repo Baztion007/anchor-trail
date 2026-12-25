@@ -5,9 +5,11 @@ import type { BudgetRate } from "@/types/affiliate";
  *
  * cruiseDaily and backpackingDaily are all-in daily spend per person as
  * [low, high] tuples in USD; flightLow/flightHigh are round-trip economy
- * fares from the US. Rates are research snapshots for 2025–2026 planning
- * and are structured as flat data so a live pricing feed or CMS collection
- * can replace the static array without touching the calculator. The id
+ * fares from the US. Rates are dated research snapshots from 2025–2026,
+ * not live quotes; the calculator UI must disclose the US departure assumption
+ * and ask international users to substitute their own origin-airport fare.
+ * The flat data can later be replaced by a live pricing feed or CMS collection.
+ * The id
  * values double as destinationId inputs for computeTripCost — do not rename.
  *
  * staysQuery / activitiesQuery / transitRoute exist so the checklist copy
