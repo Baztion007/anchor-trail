@@ -107,7 +107,7 @@ export const deals: Deal[] = [
     title: "Thailand & Cambodia Overland: Bangkok to Angkor",
     vertical: "backpacking",
     partner: "klook",
-    badge: "Route of the Month",
+    badge: "Featured Route",
     // Klook carries Thailand/Cambodia bus, shuttle, and ferry inventory;
     // attribution rides the tpx.lu redirect path (bareLink), so the CTA
     // lands on Klook with the route named in the surrounding copy.
