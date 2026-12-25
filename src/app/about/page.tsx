@@ -15,13 +15,13 @@ const STATS: { value: string; label: string }[] = [
 
 export function generateMetadata(): Metadata {
   return {
-    title: "About Sean — the Writer Behind Anchor & Trail",
+    title: "About Sean",
     description:
       "Who runs Anchor & Trail: Sean's bio, how the guides are researched, and the editorial standards behind every recommendation.",
     alternates: { canonical: "/about" },
     openGraph: {
       type: "profile",
-      title: "About Sean — the Writer Behind Anchor & Trail",
+      title: "About Sean",
       description:
         "Sean's bio, the review methodology, and the editorial standards behind every Anchor & Trail guide.",
       url: absoluteUrl("/about"),

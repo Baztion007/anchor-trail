@@ -13,12 +13,12 @@ const dateFormatter = new Intl.DateTimeFormat("en-US", {
 
 export function generateMetadata(): Metadata {
   return {
-    title: "Travel FAQ: Cruise & Backpacking Answers",
+    title: "Cruise & Backpacking FAQ",
     description:
       "Answers to common cruise and backpacking questions about trip costs, booking windows, travel insurance, safety, and planning.",
     alternates: { canonical: "/faq" },
     openGraph: {
-      title: "Travel FAQ: Cruise & Backpacking Answers",
+      title: "Cruise & Backpacking FAQ",
       description:
         "Answers to common cruise and backpacking questions about trip costs, booking windows, travel insurance, safety, and planning.",
       url: absoluteUrl("/faq"),

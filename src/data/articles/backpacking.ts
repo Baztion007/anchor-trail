@@ -12,7 +12,7 @@ export const backpackingArticles: Article[] = [
     category: "backpacking",
     tags: ["Southeast Asia", "Budget Itinerary", "Thailand", "Vietnam", "Insurance"],
     seo: {
-      title: "Southeast Asia Backpacking Budget: 3 Weeks for $1,400 (2026)",
+      title: "Southeast Asia Backpacking: $1,400",
       description:
         "A real three-week Thailand, Cambodia and Vietnam itinerary with daily costs, hostel picks, transit fares and the honest math behind a $1,400 budget.",
       keyword: "southeast asia backpacking budget",
@@ -94,7 +94,6 @@ export const backpackingArticles: Article[] = [
     ],
     relatedSlugs: [
       "balkans-backpacking-route-30-dollars-day",
-      "best-mediterranean-luxury-cruises-2026",
     ],
     hubLinks: [
       { label: "Budget Backpacking hub", href: "/backpacking" },
@@ -276,7 +275,7 @@ export const backpackingArticles: Article[] = [
     category: "backpacking",
     tags: ["Balkans", "Budget Itinerary", "Montenegro"],
     seo: {
-      title: "Balkans Backpacking: Croatia, Bosnia & Montenegro on $30/Day",
+      title: "Balkans Backpacking on $30 a Day",
       description:
         "A tested two-week Split to Kotor route with real hostel prices, bus fares and the daily math that keeps the Balkans under $30 a day.",
       keyword: "balkans backpacking route",
@@ -358,7 +357,6 @@ export const backpackingArticles: Article[] = [
     ],
     relatedSlugs: [
       "southeast-asia-backpacking-budget-itinerary",
-      "viking-vs-regent-luxury-cruise-value",
     ],
     hubLinks: [
       { label: "Budget Backpacking hub", href: "/backpacking" },

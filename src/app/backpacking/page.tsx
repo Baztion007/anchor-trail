@@ -19,7 +19,7 @@ import { BackpackingExplorer } from "./BackpackingExplorer";
 const BACKPACKING_DEALS = deals.filter((deal) => deal.vertical === "backpacking");
 const BACKPACKING_TOURS = tours.filter((tour) => tour.vertical !== "cruise");
 
-const TITLE = "Budget Backpacking — Routes, Hostels & Daily Costs";
+const TITLE = "Backpacking Routes & Costs";
 const DESCRIPTION =
   "Dorm-first routes across Southeast Asia, the Balkans and South America with honest daily costs, booked-ahead transit legs and hostels worth the bunk.";
 

@@ -4,7 +4,7 @@ import { partnerList } from "@/data/partners";
 import { breadcrumbJsonLd, jsonLdScript } from "@/lib/seo";
 
 export const metadata: Metadata = {
-  title: "Privacy Policy — What We Collect (Almost Nothing)",
+  title: "Privacy Policy",
   description:
     "What Anchor & Trail stores on your device, what partner sites see after a click, and how to manage your privacy.",
   alternates: { canonical: "/privacy" },

@@ -17,7 +17,7 @@ import { tours } from "@/data/tours";
 import { transitRoutes } from "@/data/transit";
 import { OG_DEFAULT_IMAGE, SITE, breadcrumbJsonLd, itemListJsonLd, jsonLdScript } from "@/lib/seo";
 
-const TITLE = "Excursions & Stays — Tours, Hotels, Hostels & Transit";
+const TITLE = "Tours, Hotels & Hostels";
 const DESCRIPTION =
   "Compare recommended tours, hotels, hostels, and transit options, with partner links to check current rates and availability.";
 

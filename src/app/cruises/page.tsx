@@ -17,7 +17,7 @@ const CRUISE_DEALS = deals.filter((deal) => deal.vertical === "cruise");
 const CRUISE_TOURS = tours.filter((tour) => tour.vertical === "cruise");
 const PORT_HOTELS = stays.filter((stay) => stay.tier === "luxury" && stay.nearPort);
 
-const TITLE = "Luxury Cruises — Deals, Fare Math & Port Guides";
+const TITLE = "Luxury Cruise Guides";
 const DESCRIPTION =
   "Hand-picked luxury cruise fares with honest all-in daily math, shore excursions worth leaving the ship for, and pre-cruise hotels near the terminal.";
 
