@@ -6,7 +6,7 @@ import { breadcrumbJsonLd, jsonLdScript } from "@/lib/seo";
 
 export async function generateMetadata(): Promise<Metadata> {
   return {
-    title: "Affiliate Disclosure — How Anchor & Trail Is Funded",
+    title: "Affiliate Disclosure",
     description:
       "When you book through our links, partners may pay us a commission at no extra cost. See our partners and editorial standards.",
     alternates: { canonical: "/disclosure" },
