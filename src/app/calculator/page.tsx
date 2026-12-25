@@ -43,10 +43,11 @@ export default function CalculatorPage() {
       </h1>
       <p className="mt-3 max-w-2xl text-[15px] leading-relaxed text-mist">
         Choose a travel style, a destination, and how long you are going. The math runs on our
-        snapshot 2026 rate table — all-in daily costs per region plus round-trip flights — and
-        every estimate ends with the booking checklist we would use ourselves. No upsells, no
-        fake-deal theater: totals are planning estimates, and partners always quote the live
-        rate before you pay anything.
+        planning-rate table — all-in daily costs per region plus estimated round-trip flights.
+        These are research snapshots from 2025–26, not live prices. Flight ranges use a US
+        departure assumption, so if you are flying from elsewhere, replace that part with a
+        quote from your own departure airport. Use the checklist to verify the full current
+        cost before booking; partners always show their live rate before payment.
       </p>
 
       <TripCalculator />
