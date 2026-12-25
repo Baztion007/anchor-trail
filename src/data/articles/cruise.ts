@@ -48,16 +48,6 @@ export const cruiseArticles: Article[] = [
         note: "The sticker looks expensive and quietly isn't: value the bundled first-class air and the effective day rate falls to roughly $920. Nobody hands you a bill for eleven nights.",
       },
       {
-        label: "Best Value",
-        ref: {
-          type: "deal",
-          id: "deal-celebrity-alaska",
-          label: "Celebrity Beyond: Alaska Glacier Route from Seattle",
-          why: "Not a Mediterranean fare, but the same Beyond product at the lowest per-day price we are tracking on any ship this season.",
-        },
-        note: "Flagged honestly: this one sails Alaska, not the Med. If your 2026 luxury budget has room for one big cruise and flexibility on region, $2,799 for seven nights on the newest Edge-class hardware is the value play.",
-      },
-      {
         label: "Top Shore Excursion",
         ref: {
           type: "tour",
