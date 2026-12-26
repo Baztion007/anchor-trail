@@ -19,6 +19,7 @@ import { budgetRates } from "@/data/budget";
 import { UnknownDestinationError, computeTripCost } from "@/lib/calculator";
 import { cn } from "@/lib/utils";
 import type { ChecklistItem, TripCostResult, Vertical } from "@/types/affiliate";
+import { trackAnalyticsEvent } from "@/lib/analytics";
 
 interface TripInputs {
   style: Vertical;
@@ -160,6 +161,12 @@ export function TripCalculator() {
         destinationId: inputs.destinationId,
         days: Number.isNaN(days) ? 7 : days,
         travelers: Number.isNaN(travelers) ? 2 : travelers,
+      });
+      trackAnalyticsEvent("trip_calculator_submit", {
+        travel_style: inputs.style,
+        destination_id: inputs.destinationId,
+        trip_days: Number.isNaN(days) ? 7 : days,
+        traveler_count: Number.isNaN(travelers) ? 2 : travelers,
       });
       setSubmitted({
         result,
