@@ -158,6 +158,21 @@ export default function HomePage() {
               Anchor &amp; Trail reviews both ends of travel: champagne-gold cruise fares and
               shoestring backpacking routes. Research-led comparisons, independent picks, and transparent affiliate disclosures.
             </p>
+
+            <div className="mt-6 flex flex-col items-center justify-center gap-3 sm:flex-row">
+              <Link
+                href="/cruises"
+                className="inline-flex min-h-[48px] items-center justify-center rounded-md bg-gold px-6 text-[14px] font-bold text-navy shadow-sm transition-colors hover:bg-gold-light focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-canvas"
+              >
+                Explore luxury cruises
+              </Link>
+              <Link
+                href="/backpacking"
+                className="inline-flex min-h-[48px] items-center justify-center rounded-md border border-canvas/80 bg-ink/25 px-6 text-[14px] font-bold text-canvas shadow-sm transition-colors hover:bg-ink/45 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-canvas"
+              >
+                Explore budget backpacking
+              </Link>
+            </div>
           </div>
         </div>
 
