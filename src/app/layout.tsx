@@ -6,6 +6,7 @@ import { DisclosureBar } from "@/components/site/DisclosureBar";
 import { Header } from "@/components/site/Header";
 import { Footer } from "@/components/site/Footer";
 import { AffiliateConfigCheck } from "@/components/site/AffiliateConfigCheck";
+import { AnalyticsConsent } from "@/components/site/AnalyticsConsent";
 import { SITE, jsonLdScript, organizationJsonLd, websiteJsonLd } from "@/lib/seo";
 
 export const metadata: Metadata = {
@@ -100,6 +101,7 @@ export default function RootLayout({
         >
           Skip to main content
         </a>
+        <AnalyticsConsent />
         <StyleProvider>
           <DisclosureBar />
           <Header />

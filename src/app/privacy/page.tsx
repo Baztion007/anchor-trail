@@ -10,23 +10,32 @@ export const metadata: Metadata = {
   alternates: { canonical: "/privacy" },
 };
 
-const LAST_UPDATED = "2026-12-25";
-const LAST_UPDATED_LABEL = "Dec 25, 2026";
+const LAST_UPDATED = "2026-12-26";
+const LAST_UPDATED_LABEL = "Dec 26, 2026";
 
 const SECTIONS: { id: string; heading: string; paragraphs: string[] }[] = [
   {
     id: "what-we-collect",
     heading: "What we collect",
     paragraphs: [
-      "Almost nothing. Anchor & Trail has no accounts, no comment forms, no newsletter capture, no analytics scripts, and no advertising trackers of its own. Browsing this site sends your browser's standard, anonymous request data to our host — which pages were served and when — and that is all.",
+      "Anchor & Trail uses Google Analytics 4 through Google Tag Manager only if you choose to accept analytics. Before you consent, the analytics container is not loaded and analytics events are not sent. If you accept, Google Analytics may collect pages viewed, device and browser details, approximate location, and interactions with affiliate links and the trip calculator. We do not use analytics to collect names, email addresses, payment details, or other directly identifying information. The site host also receives standard request data needed to serve pages, such as the requested URL and request time.",
       "The trip budget calculator runs entirely in your browser. The destinations, dates, and traveler counts you enter are never sent to our servers or to any partner.",
+    ],
+  },
+  {
+    id: "analytics",
+    heading: "Analytics and consent",
+    paragraphs: [
+      "If you accept analytics, we store your choice in your browser so the site can remember it on later visits. Google Analytics is loaded only after you accept. To change your choice, clear this site’s local storage and revisit the site; the consent prompt will appear again.",
+      "When enabled, analytics records page views, affiliate-link clicks (partner, destination and placement), and trip-calculator submissions (travel style, destination identifier, trip duration and traveller count). Your calculator inputs are not sent to our servers or to affiliate partners.",
+      "Google Analytics is provided by Google. Information processed by Google is subject to Google’s privacy terms and controls and may be processed outside your country.",
     ],
   },
   {
     id: "stored-on-your-device",
     heading: "What stays on your device",
     paragraphs: [
-      "Two small preferences are saved in your browser's localStorage: whether you dismissed the affiliate disclosure bar, and your reading style (the light or sepia theme). They are plain strings, readable only by this site, never transmitted anywhere, and clearing them costs you nothing.",
+      "Three small preferences are saved in your browser's localStorage: your analytics choice, whether you dismissed the affiliate disclosure bar, and your reading style (the light or sepia theme). They are plain strings, readable only by this site, never transmitted anywhere, and clearing them costs you nothing.",
     ],
   },
   {
@@ -48,7 +57,7 @@ const SECTIONS: { id: string; heading: string; paragraphs: string[] }[] = [
     id: "your-choices",
     heading: "Your choices",
     paragraphs: [
-      "You can browse the entire site without touching a single partner link, and nothing on our side tracks you either way. Clearing your browser data removes the two localStorage preferences described above. Do Not Track signals are moot here: we run no tracking scripts to honor them with.",
+      "You can reject analytics and continue using the entire site; Google Analytics will not be loaded. If you accept and later change your mind, clear this site’s local storage in your browser to reset your choice, then select Reject analytics when the prompt appears. Clearing your browser data also removes the reading-style and disclosure-bar preferences described above.",
     ],
   },
   {
@@ -70,7 +79,7 @@ const SECTIONS: { id: string; heading: string; paragraphs: string[] }[] = [
     id: "changes",
     heading: "Changes to this policy",
     paragraphs: [
-      "If our practices ever change — say, we add analytics or a newsletter — this page will be updated and the date below will move. Material changes get a plain-language note at the top of the page.",
+      "If our practices change, this page will be updated and the date below will move. Material changes get a plain-language note at the top of the page.",
     ],
   },
 ];
@@ -101,7 +110,7 @@ export default function PrivacyPage() {
       />
 
       <p className="eyebrow mt-6 text-gold-ink">
-        — The Short Version: We Don&apos;t Track You —
+        — Your Privacy Choices —
       </p>
       <h1 className="mt-2 font-serif text-[clamp(1.9rem,3.5vw,2.75rem)] font-bold leading-tight text-navy">
         Privacy Policy
@@ -109,11 +118,10 @@ export default function PrivacyPage() {
 
       <div className="mt-5 max-w-[68ch] space-y-4 text-[15px] leading-relaxed text-ink/85">
         <p>
-          Anchor &amp; Trail is an independent, reader-funded travel magazine
-          with a simple privacy posture: no accounts, no analytics, no
-          advertising profiles of our own. This page explains exactly what
-          does and does not happen when you read here and when you leave
-          through a partner link.
+          Anchor &amp; Trail is an independent, reader-funded travel magazine.
+          Analytics is optional: Google Analytics loads only if you accept.
+          This page explains what happens when you browse here and when you
+          leave through a partner link.
         </p>
         <p className="text-[13.5px] text-mist">
           Last updated{" "}
