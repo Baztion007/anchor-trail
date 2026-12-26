@@ -64,9 +64,9 @@ export function NewsletterSignup({ source = "site" }: { source?: string }) {
             One honest email a month
           </h2>
           <p className="mt-2 text-[14px] leading-relaxed text-ink/80">
-            The deals worth booking, the fares that moved, and the math behind
-            new verdicts — re-checked monthly, no paid placements, and your
-            address never leaves our list.
+            New route guides, practical booking notes, and the reasoning behind
+            our recommendations — one concise dispatch each month, with no paid
+            placements. Your address never leaves our list.
           </p>
         </div>
 
