@@ -1,3 +1,5 @@
+"use client";
+
 import { ExternalLink } from "lucide-react";
 import { getAffiliateProps } from "@/lib/affiliate";
 import type { AffiliateLinkProps } from "@/types/affiliate";
