@@ -18,7 +18,7 @@ const SECTIONS: { id: string; heading: string; paragraphs: string[] }[] = [
     id: "what-we-collect",
     heading: "What we collect",
     paragraphs: [
-      "Almost nothing. Anchor & Trail has no accounts, no comment forms, no newsletter capture, no analytics scripts, and no advertising trackers of its own. Browsing this site sends your browser's standard, anonymous request data to our host — which pages were served and when — and that is all.",
+      "Anchor & Trail uses Google Analytics 4 through Google Tag Manager only if you choose to accept analytics. Before you consent, the analytics container is not loaded and analytics events are not sent. If you accept, Google Analytics may collect pages viewed, device and browser details, approximate location, and interactions with affiliate links and the trip calculator. We do not use analytics to collect names, email addresses, payment details, or other directly identifying information. The site host also receives standard request data needed to serve pages, such as the requested URL and request time.",
       "The trip budget calculator runs entirely in your browser. The destinations, dates, and traveler counts you enter are never sent to our servers or to any partner.",
     ],
   },
@@ -35,7 +35,7 @@ const SECTIONS: { id: string; heading: string; paragraphs: string[] }[] = [
     id: "stored-on-your-device",
     heading: "What stays on your device",
     paragraphs: [
-      "Two small preferences are saved in your browser's localStorage: whether you dismissed the affiliate disclosure bar, and your reading style (the light or sepia theme). They are plain strings, readable only by this site, never transmitted anywhere, and clearing them costs you nothing.",
+      "Three small preferences are saved in your browser's localStorage: your analytics choice, whether you dismissed the affiliate disclosure bar, and your reading style (the light or sepia theme). They are plain strings, readable only by this site, never transmitted anywhere, and clearing them costs you nothing.",
     ],
   },
   {
@@ -79,7 +79,7 @@ const SECTIONS: { id: string; heading: string; paragraphs: string[] }[] = [
     id: "changes",
     heading: "Changes to this policy",
     paragraphs: [
-      "If our practices ever change — say, we add analytics or a newsletter — this page will be updated and the date below will move. Material changes get a plain-language note at the top of the page.",
+      "If our practices change, this page will be updated and the date below will move. Material changes get a plain-language note at the top of the page.",
     ],
   },
 ];
