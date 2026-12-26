@@ -8,7 +8,7 @@ export async function generateMetadata(): Promise<Metadata> {
   return {
     title: "Affiliate Disclosure",
     description:
-      "When you book through our links, partners may pay us a commission at no extra cost. See our partners and editorial standards.",
+      "Partners may pay Anchor & Trail a commission when you book through our links. See our partners and editorial standards.",
     alternates: { canonical: "/disclosure" },
   };
 }
@@ -45,14 +45,20 @@ export default function DisclosurePage() {
 
         <div className="mt-5 space-y-4 text-[15px] leading-relaxed text-ink/85">
           <p>
-            Anchor &amp; Trail is reader-supported. When you book a cruise, hotel,
-            tour, transfer, or insurance policy through a link on this site, the
-            partner pays us a small commission — and you pay exactly the same
-            price you would booking direct.
+            Anchor &amp; Trail may earn a commission when you book a cruise, hotel,
+            tour, transfer, or insurance policy through an affiliate link on this
+            site. The commission is paid by the partner or affiliate network; it
+            is not a separate booking fee charged by Anchor &amp; Trail.
           </p>
           <p>
-            That is the entire business model. No paid placements, no sponsored
-            posts, no free trips.
+            Prices, availability, eligibility, cancellation rules, and booking
+            terms are set by the provider and can change. Review the current
+            details on the provider&apos;s website before you book.
+          </p>
+          <p>
+            We do not accept payment in exchange for a favourable ranking or
+            verdict. Our recommendations are based on the research and criteria
+            described in each guide.
           </p>
         </div>
 
@@ -61,9 +67,9 @@ export default function DisclosurePage() {
         </h2>
         <ul className="mt-4 space-y-3">
           {[
-            "You never pay more. Commissions come out of the partner's margin, not out of your wallet.",
-            "We only feature partners we would book with ourselves. If a deal is weak, we say so — those flags are the point of the site.",
-            "Commissions never buy a verdict. Rankings, reviews, and recommendations are set by our research, never by the partners.",
+            "A partner or affiliate network may pay us when you complete a qualifying booking through one of our links.",
+            "The provider controls its own prices, availability, product details, and booking terms. Check the final details before purchase.",
+            "Commissions do not determine our rankings or recommendations. We explain the research basis and relevant trade-offs in each guide.",
           ].map((line) => (
             <li key={line} className="flex gap-3 text-[15px] leading-relaxed text-ink/85">
               <span
@@ -79,7 +85,8 @@ export default function DisclosurePage() {
           Our current partners
         </h2>
         <p className="mt-3 text-[15px] leading-relaxed text-ink/85">
-          Every partner we work with today, and what we earn from each:
+          Every partner we work with today, and the type of commission or referral
+          fee associated with each:
         </p>
         <ul className="mt-4 divide-y divide-sand rounded-lg border border-sand bg-sand/40">
           {partnerList.map((partner) => (
@@ -116,14 +123,14 @@ export default function DisclosurePage() {
         </ul>
 
         <p className="mt-8 text-[13.5px] text-mist">
-          Questions about any of this? Write to us via the{" "}
+          Questions about this disclosure? Use the{" "}
           <a
-            href="/about"
+            href="/contact"
             className="font-semibold text-navy underline decoration-gold decoration-2 underline-offset-4 hover:text-gold-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-navy"
           >
-            about page
+            contact form
           </a>
-          . Last updated <time dateTime="2026-11-27">Nov 27, 2026</time>.
+          . Last updated <time dateTime="2026-12-26">Dec 26, 2026</time>.
         </p>
       </div>
     </div>

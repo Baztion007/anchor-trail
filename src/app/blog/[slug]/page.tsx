@@ -169,7 +169,7 @@ export default async function ArticlePage({
           >
             full disclosure
           </Link>
-          . We only recommend what we&apos;d book ourselves.
+          . Our recommendations are based on the research and criteria described in each guide; affiliate relationships do not determine our verdicts.
         </p>
 
         <div className="mt-6 max-w-xl">
