@@ -2,6 +2,7 @@ import { ExternalLink } from "lucide-react";
 import { getAffiliateProps } from "@/lib/affiliate";
 import type { AffiliateLinkProps } from "@/types/affiliate";
 import { cn } from "@/lib/utils";
+import { trackAnalyticsEvent } from "@/lib/analytics";
 
 /**
  * The ONLY sanctioned way to render an outbound monetized link.
@@ -30,6 +31,7 @@ export function AffiliateLink({
   return (
     <a
       {...anchorProps}
+      onClick={() => trackAnalyticsEvent("affiliate_click", { partner, destination, campaign })}
       className={cn(
         "inline-flex min-h-[44px] items-center gap-1.5 font-semibold text-navy underline decoration-gold decoration-2 underline-offset-4 transition-colors duration-150 ease-out hover:text-gold-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-navy",
         className
